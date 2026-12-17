@@ -1,4 +1,4 @@
-import time1123
+import time
 import os
 
 def follow(file_path):
